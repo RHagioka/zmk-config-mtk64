@@ -84,7 +84,8 @@
         process-next;
         };
 
-        input-processors = <&zip_temp_layer 6 5000>;
+        // 横方向(X)だけ移動量を 3/2 = 1.5 倍にする（倍率は 掛ける数 割る数）
+        input-processors = <&zip_x_scaler 3 2>, <&zip_temp_layer 6 5000>;
 
     };
 
